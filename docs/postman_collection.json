@@ -1,0 +1,1445 @@
+{
+  "info": {
+    "name": "ApiBravum",
+    "description": "Colección de endpoints de ApiBravum (BravumCore).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:59804"
+    },
+    {
+      "key": "IdClasificacion",
+      "value": "1"
+    },
+    {
+      "key": "IdComercio",
+      "value": "1"
+    },
+    {
+      "key": "IdPlato",
+      "value": "1"
+    },
+    {
+      "key": "IdSucursal",
+      "value": "1"
+    },
+    {
+      "key": "IdTabla",
+      "value": "1"
+    },
+    {
+      "key": "email",
+      "value": "1"
+    },
+    {
+      "key": "id",
+      "value": "1"
+    },
+    {
+      "key": "idCarta",
+      "value": "1"
+    },
+    {
+      "key": "idRestaurant",
+      "value": "1"
+    },
+    {
+      "key": "idUsuario",
+      "value": "1"
+    },
+    {
+      "key": "language",
+      "value": "1"
+    },
+    {
+      "key": "menuId",
+      "value": "1"
+    },
+    {
+      "key": "op",
+      "value": "1"
+    },
+    {
+      "key": "palabra",
+      "value": "1"
+    },
+    {
+      "key": "rut",
+      "value": "1"
+    },
+    {
+      "key": "sndevice",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "ProductsController",
+      "item": [
+        {
+          "name": "POST /api/Producto",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Producto",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Producto"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdPlato\": 0,\n  \"IDComercio\": 1,\n  \"Nombre\": \"Pizza\",\n  \"Foto\": \"\",\n  \"Descripcion\": \"Pizza artesanal\",\n  \"NombredeFantasiaInterno\": \"Pizza Napolitana\",\n  \"ControlaInventario\": 0,\n  \"Orden\": 1,\n  \"Checked\": true,\n  \"Precio\": 9500,\n  \"TieneOferta\": false,\n  \"TipoOferta\": 0,\n  \"ValorOferta\": 0,\n  \"Ingredientes\": [],\n  \"Cualidades\": [],\n  \"Categorias\": {}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Producto",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Producto",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Producto"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/Platos/{id}/{palabra}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Platos/{{id}}/{{palabra}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Platos",
+                "{{id}}",
+                "{{palabra}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/EditarPlatos/{idRestaurant}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/EditarPlatos/{{idRestaurant}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EditarPlatos",
+                "{{idRestaurant}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdPlato\": 0,\n  \"IDComercio\": 1,\n  \"Nombre\": \"Pizza\",\n  \"Foto\": \"\",\n  \"Descripcion\": \"Pizza artesanal\",\n  \"NombredeFantasiaInterno\": \"Pizza Napolitana\",\n  \"ControlaInventario\": 0,\n  \"Orden\": 1,\n  \"Checked\": true,\n  \"Precio\": 9500,\n  \"TieneOferta\": false,\n  \"TipoOferta\": 0,\n  \"ValorOferta\": 0,\n  \"Ingredientes\": [],\n  \"Cualidades\": [],\n  \"Categorias\": {}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/AsignarCualidadesFuncionales",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/AsignarCualidadesFuncionales",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "AsignarCualidadesFuncionales"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"Productos\": [\n    1,\n    2\n  ],\n  \"Cualidades\": [\n    {\n      \"id\": 1,\n      \"valor\": \"true\"\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/EditarPlatoCarta",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/EditarPlatoCarta",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EditarPlatoCarta"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdPlato\": 0,\n  \"IDComercio\": 1,\n  \"Nombre\": \"Pizza\",\n  \"Foto\": \"\",\n  \"Descripcion\": \"Pizza artesanal\",\n  \"NombredeFantasiaInterno\": \"Pizza Napolitana\",\n  \"ControlaInventario\": 0,\n  \"Orden\": 1,\n  \"Checked\": true,\n  \"Precio\": 9500,\n  \"TieneOferta\": false,\n  \"TipoOferta\": 0,\n  \"ValorOferta\": 0,\n  \"Ingredientes\": [],\n  \"Cualidades\": [],\n  \"Categorias\": {}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/EliminaPlatos/{IdPlato}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/EliminaPlatos/{{IdPlato}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EliminaPlatos",
+                "{{IdPlato}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/Ingredientes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Ingredientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Ingredientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IDClasificación\": 1,\n  \"IDSubClasificación\": 0,\n  \"IDIngrediente\": 0,\n  \"IDIdioma\": \"es\",\n  \"Nombre\": \"Tomate\",\n  \"IDTipoUnidaddeMedida\": 1,\n  \"IDComercio\": 1,\n  \"Cuarentena\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Ingredientes/{IdClasificacion}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Ingredientes/{{IdClasificacion}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Ingredientes",
+                "{{IdClasificacion}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/Modificadores",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Modificadores",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Modificadores"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdModificador\": 0,\n  \"Nombre\": \"Extras\",\n  \"SeleccionMultiple\": true,\n  \"SeleccionUnica\": false,\n  \"Minimo\": 0,\n  \"Maximo\": 3,\n  \"Precio\": 500.0,\n  \"Elementos\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Modificadores/{IdSucursal}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Modificadores/{{IdSucursal}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Modificadores",
+                "{{IdSucursal}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/IngredientesMaestro",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/IngredientesMaestro",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "IngredientesMaestro"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/CrearSubReceta",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/CrearSubReceta",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CrearSubReceta"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdSubReceta\": 0,\n  \"IdComercio\": 1,\n  \"Nombre\": \"Salsa base\",\n  \"Cantidad\": 1,\n  \"IdUnidaddeMedida\": 1,\n  \"Detalles\": [\n    {\n      \"IdDetalle\": 0,\n      \"IdSubReceta\": 0,\n      \"IdIngrediente\": 1,\n      \"Cantidad\": 200,\n      \"IdUnidaddeMedida\": 1,\n      \"CoeficienteMerma\": 0\n    }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/ListaSubReceta",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ListaSubReceta",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ListaSubReceta"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/CategoriaIngredientes",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/CategoriaIngredientes",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CategoriaIngredientes"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/ListaCategorias",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ListaCategorias",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ListaCategorias"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/ListaTipoOfertaComercial",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ListaTipoOfertaComercial",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ListaTipoOfertaComercial"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/Imagen",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Imagen",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Imagen"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/ImagenesMsd",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/ImagenesMsd",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ImagenesMsd"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "[\n  255,\n  216,\n  255\n]",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "RestaurantController",
+      "item": [
+        {
+          "name": "POST /api/Restaurant/{idUsuario}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Restaurant/{{idUsuario}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Restaurant",
+                "{{idUsuario}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IDTipoComercio\": 1,\n  \"IdPais\": 56,\n  \"TipoVAT\": 1,\n  \"NumeroVAT\": \"12345678-5\",\n  \"NombreComercio\": \"Mi Restaurante\",\n  \"MarcaComercial\": \"Mi Marca\",\n  \"Logo\": \"\",\n  \"AtiendePublico\": 1,\n  \"GiroComercial\": \"Restaurante\",\n  \"Lema\": \"Sabor casero\",\n  \"EstadoEnPlataforma\": 1,\n  \"MensajeEnCatalogo\": \"\",\n  \"AvisoEnCatalogos\": \"\",\n  \"Venta\": 1,\n  \"Direcion\": \"Av. Principal 123\",\n  \"Longitud\": \"-70.65\",\n  \"Latitud\": \"-33.45\",\n  \"Detalles\": \"\",\n  \"Correo\": \"contacto@ejemplo.cl\",\n  \"TelefonoFijo\": 0,\n  \"TelefonoMovil\": 0,\n  \"PaginaWeb\": \"https://ejemplo.cl\",\n  \"Oferta\": [],\n  \"FechaInicio\": \"2026-01-01T00:00:00\",\n  \"FechaTermino\": \"2026-12-31T00:00:00\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Restaurant/{idUsuario}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Restaurant/{{idUsuario}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Restaurant",
+                "{{idUsuario}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/EditarRestaurant/{IdComercio}/{idUsuario}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/EditarRestaurant/{{IdComercio}}/{{idUsuario}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EditarRestaurant",
+                "{{IdComercio}}",
+                "{{idUsuario}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IDTipoComercio\": 1,\n  \"IdPais\": 56,\n  \"TipoVAT\": 1,\n  \"NumeroVAT\": \"12345678-5\",\n  \"NombreComercio\": \"Mi Restaurante\",\n  \"MarcaComercial\": \"Mi Marca\",\n  \"Logo\": \"\",\n  \"AtiendePublico\": 1,\n  \"GiroComercial\": \"Restaurante\",\n  \"Lema\": \"Sabor casero\",\n  \"EstadoEnPlataforma\": 1,\n  \"MensajeEnCatalogo\": \"\",\n  \"AvisoEnCatalogos\": \"\",\n  \"Venta\": 1,\n  \"Direcion\": \"Av. Principal 123\",\n  \"Longitud\": \"-70.65\",\n  \"Latitud\": \"-33.45\",\n  \"Detalles\": \"\",\n  \"Correo\": \"contacto@ejemplo.cl\",\n  \"TelefonoFijo\": 0,\n  \"TelefonoMovil\": 0,\n  \"PaginaWeb\": \"https://ejemplo.cl\",\n  \"Oferta\": [],\n  \"FechaInicio\": \"2026-01-01T00:00:00\",\n  \"FechaTermino\": \"2026-12-31T00:00:00\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/EliminarRestaurant/{IdComercio}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/EliminarRestaurant/{{IdComercio}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EliminarRestaurant",
+                "{{IdComercio}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/Sucursal",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Sucursal",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Sucursal"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdSucursal\": 0,\n  \"IdComercio\": 1,\n  \"NombreSucursal\": \"Casa Matriz\",\n  \"Aforo\": 40,\n  \"Mesas\": 10,\n  \"Horario_Funcionamiento\": \"09:00\",\n  \"Horario_Funcionamiento_Fin\": \"22:00\",\n  \"ReparticionPropina\": 0,\n  \"EstadoenlaPlataforma\": 1,\n  \"Delivery\": 0,\n  \"TakeAway\": 0,\n  \"Estacionamiento_Propio\": false,\n  \"Terraza\": false,\n  \"PetFriendly\": false,\n  \"DietasEspeciales\": false,\n  \"MediosdePago\": false,\n  \"Imagen\": \"\",\n  \"ImagenxSucursal\": \"\",\n  \"Direccion\": \"Av. Principal 123\",\n  \"DepartamentoOficina\": \"\",\n  \"Longitud\": \"-70.65\",\n  \"Latitud\": \"-33.45\",\n  \"Horarios\": [\n    {\n      \"Index\": 0,\n      \"HoraInicio\": \"09:00\",\n      \"HoraFin\": \"22:00\",\n      \"Dias\": [\n        {\n          \"Dia\": \"Lunes\",\n          \"Valor\": true\n        }\n      ]\n    }\n  ],\n  \"ListaCartas\": [\n    1\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Sucursal/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Sucursal/{{id}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Sucursal",
+                "{{id}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/EditarSucursal/{IdComercio}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/EditarSucursal/{{IdComercio}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EditarSucursal",
+                "{{IdComercio}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"IdSucursal\": 0,\n  \"IdComercio\": 1,\n  \"NombreSucursal\": \"Casa Matriz\",\n  \"Aforo\": 40,\n  \"Mesas\": 10,\n  \"Horario_Funcionamiento\": \"09:00\",\n  \"Horario_Funcionamiento_Fin\": \"22:00\",\n  \"ReparticionPropina\": 0,\n  \"EstadoenlaPlataforma\": 1,\n  \"Delivery\": 0,\n  \"TakeAway\": 0,\n  \"Estacionamiento_Propio\": false,\n  \"Terraza\": false,\n  \"PetFriendly\": false,\n  \"DietasEspeciales\": false,\n  \"MediosdePago\": false,\n  \"Imagen\": \"\",\n  \"ImagenxSucursal\": \"\",\n  \"Direccion\": \"Av. Principal 123\",\n  \"DepartamentoOficina\": \"\",\n  \"Longitud\": \"-70.65\",\n  \"Latitud\": \"-33.45\",\n  \"Horarios\": [\n    {\n      \"Index\": 0,\n      \"HoraInicio\": \"09:00\",\n      \"HoraFin\": \"22:00\",\n      \"Dias\": [\n        {\n          \"Dia\": \"Lunes\",\n          \"Valor\": true\n        }\n      ]\n    }\n  ],\n  \"ListaCartas\": [\n    1\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/EliminarSucursal/{IdComercio}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/EliminarSucursal/{{IdComercio}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EliminarSucursal",
+                "{{IdComercio}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/CartaMenu/{IdSucursal}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/CartaMenu/{{IdSucursal}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CartaMenu",
+                "{{IdSucursal}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nombre\": \"Carta principal\",\n  \"descripcion\": \"Carta de almuerzo\",\n  \"imagen\": \"\",\n  \"fechaInicio\": \"2026-01-01\",\n  \"fechaFin\": \"2026-12-31\",\n  \"horaInicio\": \"09:00\",\n  \"horaFin\": \"22:00\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/EditarCartaMenu/{IdSucursal}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/EditarCartaMenu/{{IdSucursal}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EditarCartaMenu",
+                "{{IdSucursal}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"idCarta\": 1,\n  \"nombre\": \"Carta principal\",\n  \"descripcion\": \"\",\n  \"imagen\": \"\",\n  \"fechaInicio\": \"2026-01-01\",\n  \"fechaFin\": \"2026-12-31\",\n  \"horaInicio\": \"09:00\",\n  \"horaFin\": \"22:00\",\n  \"check\": true,\n  \"secciones\": [],\n  \"Ofertas\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/CartaMenu/{idRestaurant}/{language}/{idCarta}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/CartaMenu/{{idRestaurant}}/{{language}}/{{idCarta}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CartaMenu",
+                "{{idRestaurant}}",
+                "{{language}}",
+                "{{idCarta}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/CartaMenuCliente/{idRestaurant}/{idCarta}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/CartaMenuCliente/{{idRestaurant}}/{{idCarta}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CartaMenuCliente",
+                "{{idRestaurant}}",
+                "{{idCarta}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/DetalleCarta/{idCarta}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/DetalleCarta/{{idCarta}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "DetalleCarta",
+                "{{idCarta}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/BorraCartaMenu/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/BorraCartaMenu/{{id}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "BorraCartaMenu",
+                "{{id}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/EditaInformacionCartaMenu",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/EditaInformacionCartaMenu",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "EditaInformacionCartaMenu"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"idCarta\": 1,\n  \"nombre\": \"Carta principal\",\n  \"descripcion\": \"\",\n  \"imagen\": \"\",\n  \"fechaInicio\": \"2026-01-01\",\n  \"fechaFin\": \"2026-12-31\",\n  \"horaInicio\": \"09:00\",\n  \"horaFin\": \"22:00\",\n  \"check\": true,\n  \"secciones\": [],\n  \"Ofertas\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/CrearOfertas",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/CrearOfertas",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CrearOfertas"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"Id\": 0,\n  \"IdComercio\": 1,\n  \"NombrePromocion\": \"2x1\",\n  \"DetallePromocion\": \"Dos por uno\",\n  \"TipoComercio\": \"1\",\n  \"TipoOferta\": 1,\n  \"DescuentoOferta\": 50,\n  \"FechadeInicio\": \"2026-01-01\",\n  \"FechadeTermino\": \"2026-01-31\",\n  \"HoraInicio\": \"12:00\",\n  \"HoraFin\": \"16:00\",\n  \"TipoPeriodicidad\": 1,\n  \"Periodicidad\": 1,\n  \"Platos\": []\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/ListarOfertas",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ListarOfertas",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ListarOfertas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/ListaCualidades",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ListaCualidades",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ListaCualidades"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/ListaUnidades",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ListaUnidades",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ListaUnidades"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/CreaCualidad/{op}",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/CreaCualidad/{{op}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "CreaCualidad",
+                "{{op}}"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"Nombre\": \"Sin gluten\",\n  \"IdCualidad\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/TabladeTablas/{IdTabla}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/TabladeTablas/{{IdTabla}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "TabladeTablas",
+                "{{IdTabla}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/ValidaRut/{rut}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/ValidaRut/{{rut}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "ValidaRut",
+                "{{rut}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/Restaurantes/Carta",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Restaurantes/Carta",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Restaurantes",
+                "Carta"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/Icons",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Icons",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Icons"
+              ]
+            }
+          }
+        },
+        {
+          "name": "GET /api/DetalleRestaurant/{id}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/DetalleRestaurant/{{id}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "DetalleRestaurant",
+                "{{id}}"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "UserController",
+      "item": [
+        {
+          "name": "POST /api/Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Login",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Login"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuario\": \"correo@ejemplo.cl\",\n  \"password\": \"MiClave\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/Edit",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Edit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Edit"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"Id\": 1,\n  \"Nombre\": \"Ana\",\n  \"Imagen\": \"\",\n  \"Correo\": \"ana@ejemplo.cl\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Register",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Register"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"Nombres\": \"Ana Pérez\",\n  \"Email\": \"ana@ejemplo.cl\",\n  \"Password\": \"MiClave\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/SendCode",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/SendCode",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "SendCode"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"Correo\": \"ana@ejemplo.cl\",\n  \"Codigo\": \"123456\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/User/Verification/{email}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/User/Verification/{{email}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "User",
+                "Verification",
+                "{{email}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/Login/User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Login/User",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Login",
+                "User"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 0,\n  \"name\": \"Invitado\",\n  \"email\": \"cliente@ejemplo.cl\",\n  \"password\": \"MiClave\",\n  \"phoneNumber\": \"+56900000000\",\n  \"moneyType\": 1,\n  \"lenguajeType\": 1,\n  \"invitatedUser\": false,\n  \"status\": true,\n  \"verificated\": false,\n  \"code\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/User",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/User",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "User"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 0,\n  \"name\": \"Invitado\",\n  \"email\": \"cliente@ejemplo.cl\",\n  \"password\": \"MiClave\",\n  \"phoneNumber\": \"+56900000000\",\n  \"moneyType\": 1,\n  \"lenguajeType\": 1,\n  \"invitatedUser\": false,\n  \"status\": true,\n  \"verificated\": false,\n  \"code\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/User/Edit",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/User/Edit",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "User",
+                "Edit"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"id\": 0,\n  \"name\": \"Invitado\",\n  \"email\": \"cliente@ejemplo.cl\",\n  \"password\": \"MiClave\",\n  \"phoneNumber\": \"+56900000000\",\n  \"moneyType\": 1,\n  \"lenguajeType\": 1,\n  \"invitatedUser\": false,\n  \"status\": true,\n  \"verificated\": false,\n  \"code\": 0\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "POST /api/Products",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Products",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Products"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"sndevice\": \"ABC123\",\n  \"menuId\": 1,\n  \"productId\": 10,\n  \"status\": true\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Products/{sndevice}/{menuId}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Products/{{sndevice}}/{{menuId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Products",
+                "{{sndevice}}",
+                "{{menuId}}"
+              ]
+            }
+          }
+        },
+        {
+          "name": "POST /api/Qualities",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/Qualities",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Qualities"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"cliente@ejemplo.cl\",\n  \"qualityId\": 1,\n  \"unityMesureId\": 1,\n  \"max\": 10,\n  \"min\": 0,\n  \"text\": \"\",\n  \"logic\": true,\n  \"status\": true,\n  \"action\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "GET /api/Qualities/{email}",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/api/Qualities/{{email}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "Qualities",
+                "{{email}}"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

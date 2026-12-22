@@ -1,0 +1,47 @@
+## Visual Studio / .NET Framework
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.pdb
+*.cache
+*.log
+*.tmp
+_ReSharper*/
+*.DotSettings.user
+.idea/
+
+## NuGet
+packages/
+*.nupkg
+!**/packages/build/
+
+## Publicación / pruebas
+PublishScripts/
+*.pubxml
+*.pubxml.user
+*.publishproj
+TestResults/
+[Tt]est[Rr]esult*/
+
+## Sistema operativo
+.DS_Store
+Thumbs.db
+
+## Secretos y configuración local (NO versionar)
+BravumCore/Web.config
+**/App.local.config
+*.secrets.config
+appsettings.*.json
+.env
+
+## Datos locales / imágenes subidas
+BravumCore/E__/

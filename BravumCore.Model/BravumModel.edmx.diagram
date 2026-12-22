@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="4c5b92260b234629a5bf3cf90ba8afad" Name="Diagram1" ZoomLevel="80">
+        <EntityTypeShape EntityType="BravumModel.Acreditacione" Width="1.5" PointX="7.75" PointY="45.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Animale" Width="1.5" PointX="5" PointY="5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Categoria" Width="1.5" PointX="4.25" PointY="27.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ComercioSucursalesGrupo" Width="1.5" PointX="2.25" PointY="29.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ConfiguracionPai" Width="1.5" PointX="7.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Contactabilidad" Width="1.5" PointX="0.75" PointY="26.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ContactabilidadComercio" Width="1.5" PointX="3" PointY="32.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ContactabilidadContrato" Width="1.5" PointX="12.25" PointY="33.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ContactabilidadPersona" Width="1.5" PointX="10" PointY="19.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Contrato" Width="1.5" PointX="7.75" PointY="18.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ContratosComercio" Width="1.5" PointX="10" PointY="33.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.CualidadesFuncionale" Width="1.5" PointX="7.5" PointY="27.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Disponibilidad" Width="1.5" PointX="7.5" PointY="31.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.DisponibilidadHistorica" Width="1.5" PointX="10.5" PointY="30.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Email" Width="1.5" PointX="3" PointY="11.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Facebook" Width="1.5" PointX="3" PointY="42.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.FormatoCatalogo" Width="1.5" PointX="5.25" PointY="53.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Horarios_Sucursal" Width="1.5" PointX="5.25" PointY="20.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Icon" Width="1.5" PointX="7.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Impuesto" Width="1.5" PointX="9.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ImpuestosxProducto" Width="1.5" PointX="7.5" PointY="35.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Ingrediente" Width="1.5" PointX="3" PointY="62.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Instagram" Width="1.5" PointX="3" PointY="44.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ItemCatalogo" Width="1.5" PointX="9.75" PointY="59.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ItemCatalogoOpcion" Width="1.5" PointX="12" PointY="45.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ItemOferta" Width="1.5" PointX="10.5" PointY="22.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.LogIngresoPersona" Width="1.5" PointX="9.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.MediosDePago" Width="1.5" PointX="9.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.MensajesCatalogo" Width="1.5" PointX="9.75" PointY="55.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Moneda" Width="1.5" PointX="5.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.NombresPaisesIdioma" Width="1.5" PointX="11.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Oferta" Width="1.5" PointX="8.25" PointY="22.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.OfertaComercial" Width="1.5" PointX="11.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.OpcionesModificadore" Width="1.5" PointX="3" PointY="38.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Permiso" Width="1.5" PointX="0.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Persona" Width="1.5" PointX="7.75" PointY="13.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.PlantillaCatalogo" Width="1.5" PointX="7.5" PointY="56.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Preparacion" Width="1.5" PointX="12" PointY="49.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ProductoOferta" Width="1.5" PointX="10.5" PointY="26.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ProductoOpcione" Width="1.5" PointX="9.75" PointY="40" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ProductoPublicado" Width="1.5" PointX="7.5" PointY="41.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Producto" Width="1.5" PointX="5.25" PointY="26" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.RelacionComercioCatalogo" Width="4.625" PointX="0.5" PointY="55.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.RelacionComercioGrupo" Width="1.5" PointX="3" PointY="48.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.RelacionProductoPreparacion" Width="1.5" PointX="9.75" PointY="49.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Responsable" Width="1.5" PointX="10" PointY="36.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Role" Width="1.5" PointX="0.75" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Roles_Permisos" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.RolesxUsuario" Width="1.5" PointX="11.75" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.SubReceta" Width="1.5" PointX="3" PointY="58.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.SubRecetaDetalle" Width="1.5" PointX="5.25" PointY="60.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TabladeEstado" Width="1.5" PointX="11.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TabladeTabla" Width="1.5" PointX="9.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Telefono" Width="1.5" PointX="3" PointY="8.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TipoAnimale" Width="1.5" PointX="2.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TipoCategoria" Width="1.5" PointX="11.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TipoCualidadesFuncionale" Width="1.5" PointX="5.25" PointY="33" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TipoDeImpuestosxProducto" Width="1.5" PointX="13.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TipoOfertaComercial" Width="1.5" PointX="13.75" PointY="3.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TiposdeVAT" Width="1.5" PointX="13.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TipoSeccione" Width="1.5" PointX="13.75" PointY="11.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Twitter" Width="1.5" PointX="3" PointY="51.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.usuario1" Width="1.5" PointX="15.75" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.WebSite" Width="1.5" PointX="3" PointY="66.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ClasificacionesIngredientesTipoComercio" Width="1.5" PointX="15.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.Colore" Width="1.5" PointX="13.75" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.ServiciosDisponiblesPorPai" Width="1.5" PointX="15.75" PointY="15.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="BravumModel.TabladeTablasporPai" Width="1.5" PointX="17.75" PointY="0.75" IsExpanded="true" />
+        <AssociationConnector Association="BravumModel.FK__Responsab__IdReg__7B264821" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Animales__idTipo__503BEA1C" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Categoria__IdCom__5224328E" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Productos__IdCat__756D6ECB" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contactab__IdCom__531856C7" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contratos__IdCom__58D1301D" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Disponibi__IdCom__5D95E53A" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Disponibi__IdCom__5F7E2DAC" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__OpcionesM__IdCom__6DCC4D03" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__RelacionC__IdCom__76619304" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__RelacionC__IdCom__7755B73D" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Responsab__IdCom__793DFFAF" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__SubReceta__IdCom__7EF6D905" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contactab__IdCon__540C7B00" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contactab__IdCon__55009F39" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contactab__IdCon__56E8E7AB" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Emails__IdContac__6166761E" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Facebook__IdCont__625A9A57" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Instagram__IdCon__662B2B3B" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Telefonos__IdCon__01D345B0" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Twitter__IdConta__02C769E9" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__WebSite__IdConta__03BB8E22" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contactab__IdCon__55F4C372" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contactab__IdPer__57DD0BE4" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Contratos__IdCon__59C55456" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Cualidade__IDCua__5AB9788F" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Cualidade__IDPro__5BAD9CC8" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Disponibi__IdPro__5E8A0973" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Disponibi__IdPro__607251E5" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__FormatoCa__IdCat__634EBE90" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__MensajesC__IdCat__6BE40491" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Plantilla__IdCat__6EC0713C" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Impuestos__IdPro__65370702" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__SubReceta__IdIng__7FEAFD3E" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ItemCatal__IdIte__681373AD" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ItemCatal__IdOpc__690797E6" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ItemCatal__IdPro__69FBBC1F" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ItemOfert__IdOfe__6AEFE058" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ProductoO__IdOfe__70A8B9AE" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ProductoO__IdOpc__72910220" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK_Roles_Permisos_Permisos" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Responsab__IdPer__7A3223E8" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__Preparaci__IdPre__6FB49575" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ProductoO__IdPro__719CDDE7" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ProductoO__IdPro__73852659" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__ProductoP__IdPro__74794A92" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__RelacionP__IdPro__7849DB76" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK_Roles_Permisos_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="BravumModel.FK__SubReceta__IdSub__00DF2177" ManuallyRouted="false" />
+        <EntityTypeShape EntityType="BravumModel.SeccionesCatalogo" Width="1.5" PointX="7.5" PointY="52.375" />
+        <AssociationConnector Association="BravumModel.FK__Secciones__IdCat__7E02B4CC" />
+        <AssociationConnector Association="BravumModel.FK__ItemCatal__IdSec__671F4F74" />
+        <AssociationConnector Association="BravumModel.FK__MensajesC__IdSec__6CD828CA" />
+        <EntityTypeShape EntityType="BravumModel.Direccion" Width="1.5" PointX="3" PointY="15.5" />
+        <AssociationConnector Association="BravumModel.FK__Direccion__IdCon__37703C52" />
+        <EntityTypeShape EntityType="BravumModel.AtributosComercio" Width="1.5" PointX="3" PointY="20.125" />
+        <AssociationConnector Association="BravumModel.FK__Atributos__IdCom__2BFE89A6" />
+        <AssociationConnector Association="BravumModel.FK__Horarios___IdSuc__3F115E1A" />
+        <EntityTypeShape EntityType="BravumModel.UnidadeDeMedida" Width="1.5" PointX="18.375" PointY="4.75" />
+        <EntityTypeShape EntityType="BravumModel.ProductosFavorito" Width="1.5" PointX="20.625" PointY="20.5" />
+        <AssociationConnector Association="BravumModel.FK__Productos__IdPro__50C5FA01" />
+        <EntityTypeShape EntityType="BravumModel.UsuarioTemporal" Width="1.5" PointX="18.375" PointY="13.75" />
+        <AssociationConnector Association="BravumModel.FK__Productos__IdUsu__7132C993" />
+        <EntityTypeShape EntityType="BravumModel.RelacionAtributosComercioCatalogo" Width="1.5" PointX="5.25" PointY="17" />
+        <AssociationConnector Association="BravumModel.FK__RelacionA__IdAtr__2116E6DF" />
+        <EntityTypeShape EntityType="BravumModel.Usuario" Width="1.5" PointX="12.375" PointY="18.75" />
+        <EntityTypeShape EntityType="BravumModel.MisCualidadesFuncionale" Width="1.5" PointX="20.625" PointY="16" />
+        <AssociationConnector Association="BravumModel.FK__MisCualid__IdCua__14B10FFA" />
+        <AssociationConnector Association="BravumModel.FK__MisCualid__IdUni__15A53433" />
+        <AssociationConnector Association="BravumModel.FK__MisCualid__IdUni__1699586C" />
+        </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
